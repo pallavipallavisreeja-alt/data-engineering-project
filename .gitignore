@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+output/*.db
+
+# CSV outputs (optional: if you want to regenerate from ETL)
+output/*.csv
+
+# VS Code settings
+.vscode/
